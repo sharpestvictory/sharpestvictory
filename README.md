@@ -15,7 +15,7 @@
     <p>im probably a himedere and a dorodere from the dere types. maybe.</p>
     <p>i love pastel & neon colors, black, yellow, red and green!</p>
     <p>also i am getting psychologist appointments to grt diagnosed for possibly audhd🤔🤔 or others idk bruh i got no idea</p>
-    <p>andd might be sx259 9w1 i need to check again</p>
+    <p>andd might be sx259 9w8 istj i need to check again</p>
   </div>
 
 
