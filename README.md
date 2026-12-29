@@ -58,8 +58,8 @@
 <img width="386" height="39" alt="image" src="https://github.com/user-attachments/assets/8892a673-6f8d-4114-8dbd-1f360921d2b7" />
 <img width="542" height="473" alt="image" src="https://github.com/user-attachments/assets/1374491f-1043-49b0-a440-c8596c2e545d" />
 <img width="649" height="367" alt="image" src="https://github.com/user-attachments/assets/cba3868e-0e66-4143-b496-0bbcee2b1365" />
+<img width="476" height="129" alt="image" src="https://github.com/user-attachments/assets/4f26b63e-b8fd-42c8-9bb7-5fcd64f1f76e" />
 
-  ignore how im afk in half of them bro
 
 
   </details>
