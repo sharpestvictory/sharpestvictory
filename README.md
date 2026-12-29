@@ -54,7 +54,9 @@
 <img width="189" height="144" alt="image" src="https://github.com/user-attachments/assets/a4ca1707-581c-4a2f-9f2d-49294a468207" />
 <img width="211" height="210" alt="image" src="https://github.com/user-attachments/assets/f8575d0d-1e90-44cd-9213-0fe1a6f7858e" />
 <img width="509" height="400" alt="image" src="https://github.com/user-attachments/assets/69747266-ea14-44b4-960d-13032dbbc08f" />
-ignore how im afk in half of them bro
+<img width="612" height="472" alt="image" src="https://github.com/user-attachments/assets/e4ac9173-0c2e-4bd6-9eb7-5111cb503d79" />
+
+  ignore how im afk in half of them bro
 
 
   </details>
