@@ -39,6 +39,26 @@
    </table>
 
 
+<table border="0" align="left">
+    <tr></tr>
+      <th>
+   <details>
+        <summary>the best fucking duo GO</summary>
+
+<img width="549" height="59" alt="image" src="https://github.com/user-attachments/assets/0b73b287-823b-46ea-a675-ef9c6d4d3d73" />
+<img width="190" height="191" alt="image" src="https://github.com/user-attachments/assets/b83ddced-8c60-463f-bcb2-5a6d261f2dd2" />
+<img width="297" height="243" alt="image" src="https://github.com/user-attachments/assets/80d8d696-e24e-4187-9114-5771aa1f677a" />
+<img width="350" height="198" alt="image" src="https://github.com/user-attachments/assets/ba22bf75-a914-4e18-8431-cffdfe27af52" />
+<img width="177" height="111" alt="image" src="https://github.com/user-attachments/assets/5c4109ec-dc8a-4bca-909b-7d485d145cb4" />
+<img width="267" height="195" alt="image" src="https://github.com/user-attachments/assets/3f4101ec-b6cf-4ed0-86c4-6fc31e7ba6cc" />
+<img width="189" height="144" alt="image" src="https://github.com/user-attachments/assets/a4ca1707-581c-4a2f-9f2d-49294a468207" />
+<img width="211" height="210" alt="image" src="https://github.com/user-attachments/assets/f8575d0d-1e90-44cd-9213-0fe1a6f7858e" />
+<img width="509" height="400" alt="image" src="https://github.com/user-attachments/assets/69747266-ea14-44b4-960d-13032dbbc08f" />
+ignore how im afk in half of them bro
 
 
-hii still a wip
+  </details>
+      </th>
+   </table>
+
+
