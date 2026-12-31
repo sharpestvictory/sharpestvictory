@@ -26,13 +26,14 @@
   <div align="center">
     <p>overly sensitive people sorry</p>
     <p>people who think ragebaiting me is silly unless ur oomf ur getting blocked</p>
-    <p>overly dependant people, esp when its towards me. sorry im not going thru that dude</p>
+    <p>overly dependant people, esp when its towards me. sorry im not going thru that again dude</p>
     <p>probably people who r preds, grmmers. and shit like that dni<p>
     <p>age players, ageres are ok whatever idrc do ur thing</p>
     <p>ex friends, esp ones i have a bad past with</p>
     <p>russians, i had an very BAD experience with them so sorry. respectfully dni</p>
     <p>thin ice are fandoms like pjsk, sonic, tdi, crk and more probably.. sorry bruh</p> 
-    <p>idk anymore dnis jjust dont be annoying uneless oomf</p>
+    <p>idk anymore dnis jjust dont be annoying uneless oomf</p> 
+    <p>disclaimer idc if ur overly sensitive or dependant im not the right person to be with if ur like that mb</p>
   </div>
 </details>
 <br>
