@@ -31,7 +31,8 @@
     <p>age players, ageres are ok whatever idrc do ur thing</p>
     <p>ex friends, esp ones i have a bad past with</p>
     <p>russians, i had an very BAD experience with them so sorry. respectfully dni</p>
-    <p>thin ice are fandoms like pjsk, sonic, tdi, crk and more probably.. sorry bruh</p>
+    <p>thin ice are fandoms like pjsk, sonic, tdi, crk and more probably.. sorry bruh</p> 
+    <p>idk anymore dnis jjust dont be annoying uneless oomf</p>
   </div>
 </details>
 <br>
