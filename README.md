@@ -1,6 +1,6 @@
 
 
-![GitHub Views](https://komarev.com/ghpvc/?username=sharpestvictory&amp;color=2a3154&amp;style=flat&amp;label=fuckin losers)
+![GitHub Views](https://komarev.com/ghpvc/?username=sharpestvictory&amp;color=2a3154&amp;style=flat&amp;label=losers)
 
 
 
