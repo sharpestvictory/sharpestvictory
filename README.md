@@ -45,7 +45,7 @@
    <details>
         <summary>the best fucking duo GO</summary>
      
-her other git so u can see other cute clips of us @ONE-WlNGEDANGEL on nocturnalwhispers acc 
+her git is the first one on my bio if ur curious about other clips
 
 <img width="549" height="59" alt="image" src="https://github.com/user-attachments/assets/0b73b287-823b-46ea-a675-ef9c6d4d3d73" />
 <img width="190" height="191" alt="image" src="https://github.com/user-attachments/assets/b83ddced-8c60-463f-bcb2-5a6d261f2dd2" />
