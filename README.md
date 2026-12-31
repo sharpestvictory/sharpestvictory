@@ -60,8 +60,8 @@
 <img width="649" height="367" alt="image" src="https://github.com/user-attachments/assets/cba3868e-0e66-4143-b496-0bbcee2b1365" />
 <img width="476" height="129" alt="image" src="https://github.com/user-attachments/assets/4f26b63e-b8fd-42c8-9bb7-5fcd64f1f76e" />
 <img width="363" height="554" alt="image" src="https://github.com/user-attachments/assets/43786cb7-4cd5-4901-9f1f-fbf0ff4b2622" />
-<img width="649" height="367" alt="video" src="https://github.com/user-attachments/assets/a04297dc-8b27-45f9-9b8f-5f67fc7cf072" />
-
+[<img width="649" height="367" alt="video" src="https://github.com/user-attachments/assets/a04297dc-8b27-45f9-9b8f-5f67fc7cf072" />
+](https://github.com/user-attachments/assets/a04297dc-8b27-45f9-9b8f-5f67fc7cf072)
 
   </details>
       </th>
