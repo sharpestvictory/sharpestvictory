@@ -13,8 +13,8 @@
     <p>i speak dutchm and english.. ihave to learn portuguese but im too lazy</p>
     <p>im pansexual and genderfluid. i also have an pref towards girls.<p>
     <p>im probably a himedere and a dorodere from the dere types. maybe.</p>
-    <p>i love pastel & neon colors, black, yellow, red and green!</p>
-    <p>also i am getting psychologist appointments to grt diagnosed for possibly audhd🤔🤔 or others idk bruh i got no idea</p>
+    <p>i love pastel & neon colors, black, yellow GOLD too, red and green</p>
+    <p>also i am getting psychologist appointments to grt diagnosed for possibly audhd🤔🤔 or others idk dude i got no idea</p>
     <p>andd might be sx925 9w8 istj i need to check again</p>
   </div>
 </details>
