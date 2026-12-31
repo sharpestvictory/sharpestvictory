@@ -20,19 +20,18 @@
 </details>
 <br>
 
-
 <details>
-  <summary><ins>about me</ins></summary>
+  <summary><ins>dni</ins></summary>
 
   <div align="center">
-    <p>hi, my name is cici, ruth, roy and ross. my uhmm birthday is may 1 and im a minor. 18+ dni or IWCIWCIWC</p>
-    <p>latina mix, half brazilian andeyah i forgot</p>
-    <p>i speak dutchm and english.. ihave to learn portuguese but im too lazy</p>
-    <p>im pansexual and genderfluid. i also have an pref towards girls.<p>
-    <p>im probably a himedere and a dorodere from the dere types. maybe.</p>
-    <p>i love pastel & neon colors, black, yellow, red and green!</p>
-    <p>also i am getting psychologist appointments to grt diagnosed for possibly audhd🤔🤔 or others idk bruh i got no idea</p>
-    <p>andd might be sx925 9w8 istj i need to check again</p>
+    <p>overly sensitive people sorry</p>
+    <p>people who think ragebaiting me is silly unless ur oomf ur getting blocked</p>
+    <p>overly dependant people, esp when its towards me. sorry im not going thru that dude</p>
+    <p>probably people who r preds, grmmers. and shit like that dni<p>
+    <p>age players, ageres are ok whatever idrc do ur thing</p>
+    <p>ex friends, esp ones i have a bad past with</p>
+    <p>russians, i had an very BAD experience with them so sorry. respectfully dni</p>
+    <p>thin ice are fandoms like pjsk, sonic, tdi, crk and more probably.. sorry bruh</p>
   </div>
 </details>
 <br>
