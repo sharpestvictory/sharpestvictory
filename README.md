@@ -25,7 +25,7 @@
 
   <div align="center">
     <p>basic dni like racists, homophobes etc</p>
-    <p>people who think ragebaiting me is silly unless ur oomf ur getting blocked</p>
+    <p>people who think ragebaiting me is silly unless ur oomf ur gettinG BLCOEKD</p>
     <p>overly sensitive and dependant people, esp when its toward me bro😭sorry im not going thru that again dude</p>
     <p>probably people who r preds, grmmers. and shit like that dni<p>
     <p>age players, ageres are ok whatever idrc do ur thing</p>
