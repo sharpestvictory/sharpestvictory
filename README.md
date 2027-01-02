@@ -45,7 +45,8 @@
       <th>
    <details>
         <summary>my cute awards</summary>
-     
+
+     bro c6/crimson/marie can u nominate for me aswell bruh im mf lazy
 <img width="549" height="59" alt="image" src="https://github.com/user-attachments/assets/0b73b287-823b-46ea-a675-ef9c6d4d3d73" />
     <img width="834" height="59" alt="image" src="https://github.com/user-attachments/assets/b20a2e54-9744-415a-b206-28b2e9b6f33b" />
 <img width="763" height="27" alt="image" src="https://github.com/user-attachments/assets/a9b98587-1edf-4661-8a8b-105031d499fe" />
